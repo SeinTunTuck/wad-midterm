@@ -4,6 +4,6 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "midterm-task-management-app/",
+  base: "midterm-task-manager-app/",
   plugins: [react(), tailwindcss()],
 });
